@@ -1,0 +1,262 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Sabiya Yousuf Mehndi</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Hanken+Grotesk:wght@400;500;700&display=swap">
+<style>
+/* Layout: arch-framed hero photos (a nod to Kashmiri doorways), then speciality tiles, a filterable gallery, and one Instagram call to action. */
+:root{
+  --bg:#FFFDFB; --surface:#F8EFE8; --ink:#33180D; --muted:#6F5547; --line:#E7D5C8;
+  --henna:#A9481A; --henna-ink:#FFFFFF; --leaf:#3E5A3B;
+  --display:'Fraunces',Georgia,'Times New Roman',serif;
+  --body:'Hanken Grotesk',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#150E0A; --surface:#221611; --ink:#F6EBE1; --muted:#C2A898; --line:#3A2A21;
+  --henna:#E58C52; --henna-ink:#1A0E07; --leaf:#9DBB8F; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#150E0A; --surface:#221611; --ink:#F6EBE1; --muted:#C2A898; --line:#3A2A21;
+  --henna:#E58C52; --henna-ink:#1A0E07; --leaf:#9DBB8F; color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0}
+.wrap{max-width:1120px;margin:0 auto}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.1;margin:0;text-wrap:balance;letter-spacing:-.01em}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--henna);outline-offset:3px;border-radius:6px}
+.eyebrow{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--henna)}
+
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:18px;flex-wrap:wrap}
+.brand{font-family:var(--display);font-weight:700;font-size:1.15rem;text-decoration:none}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:.95rem}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--henna)}
+
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding-block:36px 72px}
+.hero h1{font-size:clamp(2.6rem,6.4vw,4.8rem);margin-block:14px 18px}
+.hero h1 em{font-style:italic;color:var(--henna);font-weight:500}
+.lede{font-size:1.15rem;color:var(--muted);max-width:34ch}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:1rem;border:2px solid var(--henna)}
+.btn.primary{background:var(--henna);color:var(--henna-ink)}
+.btn.ghost{color:var(--henna);background:transparent}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;flex:none}
+.stats{display:flex;gap:34px;flex-wrap:wrap;margin-top:38px;padding-top:22px;border-top:1px solid var(--line)}
+.stat b{display:block;font-family:var(--display);font-size:2rem;line-height:1.1}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+.arches{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:end;min-width:0}
+.arches img{width:100%;height:auto;object-fit:cover;border-radius:999px 999px 14px 14px;display:block;background:var(--surface)}
+.arches img:nth-child(1){aspect-ratio:3/4.6}
+.arches img:nth-child(2){aspect-ratio:3/3.6;margin-bottom:0}
+
+section{padding-block:68px}
+.head{display:flex;flex-direction:column;gap:10px;margin-bottom:34px;max-width:60ch}
+.head h2{font-size:clamp(2rem,4.4vw,3rem)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.about p{font-size:1.1rem;color:var(--muted)}
+.skills{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.skills li{padding:15px 0;border-bottom:1px solid var(--line);display:flex;gap:14px;align-items:baseline}
+.skills li::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--henna);flex:none;transform:translateY(-1px)}
+
+.band{background:var(--surface);margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)));padding-inline:max(16px,env(safe-area-inset-left,0px))}
+.styles{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.style{display:flex;flex-direction:column;gap:12px;text-decoration:none;min-width:0}
+.style img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 12px 12px;display:block}
+.style h3{font-size:1.25rem}
+.style p{font-size:.92rem;color:var(--muted);line-height:1.45}
+.style:hover h3{color:var(--henna)}
+
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.chip{font:inherit;font-weight:500;font-size:.95rem;padding:9px 18px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--henna);border-color:var(--henna);color:var(--henna-ink)}
+.gallery{columns:3;column-gap:14px}
+.g{break-inside:avoid;margin:0 0 14px;display:block;width:100%;padding:0;border:0;background:var(--surface);border-radius:12px;overflow:hidden;cursor:zoom-in}
+.g img{width:100%;height:auto;display:block;transition:transform .35s}
+.g:hover img{transform:scale(1.03)}
+.g[hidden]{display:none}
+
+.insta{text-align:center;padding-block:76px;border-top:1px solid var(--line)}
+.insta h2{font-size:clamp(2rem,4.6vw,3.2rem);margin-bottom:12px}
+.insta p{color:var(--muted);margin-bottom:26px}
+.handle{display:block;font-family:var(--display);font-size:clamp(1.6rem,4vw,2.4rem);color:var(--henna);margin-bottom:24px}
+footer{padding-block:26px 40px;font-size:.88rem;color:var(--muted);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line)}
+
+.lb{position:fixed;inset:0;background:rgba(15,8,4,.92);display:none;align-items:center;justify-content:center;z-index:50;padding:56px 16px}
+.lb.open{display:flex}
+.lb img{max-width:100%;max-height:100%;border-radius:10px;display:block}
+.lb button{position:absolute;background:rgba(255,255,255,.14);color:#fff;border:0;width:46px;height:46px;border-radius:50%;font-size:1.5rem;cursor:pointer;line-height:1}
+.lb .x{top:max(12px,env(safe-area-inset-top,0px));right:max(12px,env(safe-area-inset-right,0px))}
+.lb .p{left:max(10px,env(safe-area-inset-left,0px));top:50%}
+.lb .n{right:max(10px,env(safe-area-inset-right,0px));top:50%}
+
+@media (max-width:900px){
+  .hero,.about{grid-template-columns:1fr;gap:36px}
+  .styles{grid-template-columns:repeat(2,1fr)}
+  .gallery{columns:2}
+  nav ul{gap:16px}
+}
+@media (max-width:440px){.styles{gap:12px}.stats{gap:24px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.g img,.btn{transition:none}.btn:hover{transform:none}}
+</style>
+
+<div class="wrap">
+  <nav>
+    <a class="brand" href="#top">Sabiya Yousuf</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#styles">Styles</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#instagram">Instagram</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero" id="top">
+    <div>
+      <span class="eyebrow">Professional mehndi artist · Budgam, Kashmir</span>
+      <h1>Where every hand tells a <em>story</em></h1>
+      <p class="lede">Bridal, non-bridal, minimal and trending henna designs, drawn with care and fine detail.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="https://www.instagram.com/mehndibysab1/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          Message on Instagram
+        </a>
+        <a class="btn ghost" href="#portfolio">See the work</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>5 years</b><span>of experience</span></div>
+        <div class="stat"><b>100+</b><span>clients attended</span></div>
+        <div class="stat"><b>Budgam</b><span>Kashmir</span></div>
+      </div>
+    </div>
+    <div class="arches">
+      <img src="img/bridal-2.jpg" alt="Bridal mehndi on both hands" width="480" height="640">
+      <img src="img/bridal-4.jpg" alt="Bridal mehndi on both forearms" width="432" height="630">
+    </div>
+  </header>
+</div>
+
+<div class="band" id="about">
+  <div class="wrap">
+    <section class="about">
+      <div>
+        <div class="head"><span class="eyebrow">About</span><h2>Elegant, intricate and made for you</h2></div>
+        <p>A passionate and creative mehndi artist with 5 years of experience in creating elegant, intricate and beautiful henna designs. Specialised in bridal and non-bridal mehndi, traditional patterns, minimalist styles and modern trending designs. Trusted by 100+ clients, I deliver artistic designs with precision, creativity and attention to detail.</p>
+      </div>
+      <div>
+        <div class="head"><span class="eyebrow">Skills</span></div>
+        <ul class="skills">
+          <li>Intricate detailing and precision</li>
+          <li>Traditional and contemporary designs</li>
+          <li>Creative pattern selection</li>
+          <li>Customised mehndi artwork</li>
+          <li>Artistic creativity and attention to detail</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+</div>
+
+<div class="wrap">
+  <section id="styles">
+    <div class="head"><span class="eyebrow">Areas of expertise</span><h2>Five styles, one steady hand</h2></div>
+    <div class="styles">
+      <a class="style" href="#portfolio" data-go="bridal"><img src="img/bridal-2.jpg" alt="Bridal mehndi" width="480" height="640"><h3>Bridal</h3><p>Full hands, arms and feet for the big day.</p></a>
+      <a class="style" href="#portfolio" data-go="non-bridal"><img src="img/non-bridal-1.jpg" alt="Non-bridal mehndi" width="516" height="613"><h3>Non-bridal</h3><p>Designs for festivals, family events and parties.</p></a>
+      <a class="style" href="#portfolio" data-go="trending"><img src="img/trending-1.jpg" alt="Trending mehndi" width="480" height="640"><h3>Trending</h3><p>Fresh patterns that follow what is popular now.</p></a>
+      <a class="style" href="#portfolio" data-go="minimal"><img src="img/minimal-1.jpg" alt="Minimal mehndi" width="504" height="672"><h3>Minimal</h3><p>Light, clean designs with space to breathe.</p></a>
+      <a class="style" href="#portfolio" data-go="bail"><img src="img/bail-1.jpg" alt="Bail mehndi" width="585" height="1040"><h3>Bail</h3><p>Flowing vine patterns that travel along the hand.</p></a>
+    </div>
+  </section>
+
+  <section id="portfolio" style="padding-top:20px">
+    <div class="head"><span class="eyebrow">Portfolio</span><h2>A look at recent work</h2></div>
+    <div class="filters" role="group" aria-label="Filter portfolio by style">
+      <button class="chip" data-f="all" aria-pressed="true">All</button>
+      <button class="chip" data-f="bridal" aria-pressed="false">Bridal</button>
+      <button class="chip" data-f="non-bridal" aria-pressed="false">Non-bridal</button>
+      <button class="chip" data-f="trending" aria-pressed="false">Trending</button>
+      <button class="chip" data-f="minimal" aria-pressed="false">Minimal</button>
+      <button class="chip" data-f="bail" aria-pressed="false">Bail</button>
+    </div>
+    <div class="gallery" id="gallery"></div>
+  </section>
+</div>
+
+<div class="wrap">
+  <section class="insta" id="instagram">
+    <span class="eyebrow">More work</span>
+    <h2 style="margin-top:10px">See more on Instagram</h2>
+    <p>New designs are posted there. Send a message to ask about a booking.</p>
+    <a class="handle" href="https://www.instagram.com/mehndibysab1/" target="_blank" rel="noopener">@mehndibysab1</a>
+    <a class="btn primary" href="https://www.instagram.com/mehndibysab1/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+      Open Instagram
+    </a>
+  </section>
+  <footer><span>Sabiya Yousuf · Professional Mehndi Artist</span><span>Budgam, Kashmir</span></footer>
+</div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="x" aria-label="Close">&times;</button>
+  <button class="p" aria-label="Previous photo">&#8249;</button>
+  <img id="lbimg" alt="">
+  <button class="n" aria-label="Next photo">&#8250;</button>
+</div>
+
+<script>
+(function(){
+  var data=[
+    ["bridal",[[2,538,616],[2,480,640],[3,531,585],[4,432,630]],"Bridal"],
+    ["non-bridal",[[1,516,613],[2,516,916],[3,576,756],[4,515,672]],"Non-bridal"],
+    ["trending",[[1,480,640],[2,504,542],[3,480,640],[4,540,530]],"Trending"],
+    ["minimal",[[1,504,672],[2,500,750],[3,648,1152],[4,540,675]],"Minimal"],
+    ["bail",[[1,585,1040],[2,500,750],[3,432,576],[4,744,993]],"Bail"]
+  ];
+  var sizes={
+    "bridal":[[538,616],[480,640],[531,585],[432,630]],
+    "non-bridal":[[516,613],[516,916],[576,756],[515,672]],
+    "trending":[[480,640],[504,542],[480,640],[540,530]],
+    "minimal":[[504,672],[500,750],[648,1152],[540,675]],
+    "bail":[[585,1040],[500,750],[432,576],[744,993]]
+  };
+  var g=document.getElementById('gallery'),items=[];
+  ["bridal","non-bridal","trending","minimal","bail"].forEach(function(c){
+    var label={"bridal":"Bridal","non-bridal":"Non-bridal","trending":"Trending","minimal":"Minimal","bail":"Bail"}[c];
+    sizes[c].forEach(function(s,i){
+      var b=document.createElement('button');b.className='g';b.type='button';b.dataset.c=c;
+      b.setAttribute('aria-label','Open '+label+' mehndi photo '+(i+1));
+      var im=document.createElement('img');im.src='img/'+c+'-'+(i+1)+'.jpg';im.width=s[0];im.height=s[1];
+      im.alt=label+' mehndi design '+(i+1);
+      b.appendChild(im);g.appendChild(b);items.push(b);
+    });
+  });
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  function filter(f){
+    chips.forEach(function(c){c.setAttribute('aria-pressed',String(c.dataset.f===f))});
+    items.forEach(function(b){b.hidden=!(f==='all'||b.dataset.c===f)});
+  }
+  chips.forEach(function(c){c.addEventListener('click',function(){filter(c.dataset.f)})});
+  [].slice.call(document.querySelectorAll('[data-go]')).forEach(function(a){
+    a.addEventListener('click',function(){filter(a.dataset.go)});
+  });
+  var lb=document.getElementById('lb'),lbimg=document.getElementById('lbimg'),cur=0,vis=[];
+  function show(){var b=vis[cur],im=b.querySelector('img');lbimg.src=im.src;lbimg.alt=im.alt}
+  function open(b){vis=items.filter(function(x){return !x.hidden});cur=vis.indexOf(b);show();lb.classList.add('open')}
+  function close(){lb.classList.remove('open')}
+  function step(d){cur=(cur+d+vis.length)%vis.length;show()}
+  items.forEach(function(b){b.addEventListener('click',function(){open(b)})});
+  lb.querySelector('.x').addEventListener('click',close);
+  lb.querySelector('.p').addEventListener('click',function(){step(-1)});
+  lb.querySelector('.n').addEventListener('click',function(){step(1)});
+  lb.addEventListener('click',function(e){if(e.target===lb)close()});
+  document.addEventListener('keydown',function(e){
+    if(!lb.classList.contains('open'))return;
+    if(e.key==='Escape')close();if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1);
+  });
+})();
+</script>
+
+</body></html>
